@@ -62,8 +62,9 @@
       display:flex; align-items:center; justify-content:center; font-size:4rem;
     }
     .detail-meta-list { list-style:none; margin:1rem 0 1.5rem; }
-    .detail-meta-list li { display:flex; justify-content:space-between; padding:.7rem 0; border-bottom:1px solid rgba(255,255,255,.08); font-size:.9rem; }
-    .detail-meta-list span:first-child { color:var(--abu-terang); }
+    .detail-meta-list li { display:flex; justify-content:space-between; padding:.7rem 0; border-bottom:1px solid rgba(255,255,255,.08); font-size:.9rem; gap:1rem; }
+    .detail-meta-list span:first-child { color:var(--abu-terang); flex-shrink:0; }
+    .detail-meta-list span:last-child { text-align:right; word-break:break-word; }
     .btn-group { display:flex; gap:.8rem; flex-wrap:wrap; }
     .btn-group .btn-utama, .btn-group .btn-wa { flex:1; min-width:160px; text-align:center; }
     footer { margin-top:5rem; padding-top:2rem; border-top:1px solid rgba(255,255,255,.12); text-align:center; color:var(--abu-terang); font-size:.85rem; }
@@ -73,14 +74,9 @@
     .popup-overlay {
       position: fixed; inset: 0;
       background: rgba(5, 5, 12, 0.72);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 9999;
-      padding: 1.2rem;
-      animation: fadeIn 0.3s ease;
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center;
+      z-index: 9999; padding: 1.2rem; animation: fadeIn 0.3s ease;
     }
     .popup-overlay.tampil { display: flex; }
     @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
@@ -90,110 +86,53 @@
     }
     .popup-box {
       background: linear-gradient(145deg, rgba(30, 20, 55, 0.95), rgba(15, 10, 35, 0.95));
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
       border: 1px solid rgba(255, 255, 255, 0.18);
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(37, 211, 102, 0.15);
-      border-radius: 24px;
-      max-width: 420px;
-      width: 100%;
-      padding: 2rem 1.8rem 1.8rem;
-      text-align: center;
-      position: relative;
+      border-radius: 24px; max-width: 420px; width: 100%;
+      padding: 2rem 1.8rem 1.8rem; text-align: center; position: relative;
       animation: popIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
     .popup-close {
-      position: absolute;
-      top: 12px; right: 12px;
-      width: 34px; height: 34px;
-      border-radius: 50%;
+      position: absolute; top: 12px; right: 12px;
+      width: 34px; height: 34px; border-radius: 50%;
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.15);
-      color: var(--teks);
-      font-size: 1.2rem;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.2s;
-      line-height: 1;
+      color: var(--teks); font-size: 1.2rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.2s; line-height: 1;
     }
-    .popup-close:hover {
-      background: rgba(255, 77, 109, 0.25);
-      border-color: var(--aksen);
-      transform: rotate(90deg);
-    }
-    .popup-icon {
-      font-size: 3rem;
-      margin-bottom: 0.8rem;
-      display: block;
-      animation: bounce 2s infinite;
-    }
-    @keyframes bounce {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
-    }
+    .popup-close:hover { background: rgba(255, 77, 109, 0.25); border-color: var(--aksen); transform: rotate(90deg); }
+    .popup-icon { font-size: 3rem; margin-bottom: 0.8rem; display: block; animation: bounce 2s infinite; }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
     .popup-badge {
       display: inline-block;
-      background: rgba(37, 211, 102, 0.18);
-      color: #25D366;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 0.3rem 0.9rem;
-      border-radius: 999px;
-      margin-bottom: 1rem;
-      border: 1px solid rgba(37, 211, 102, 0.4);
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
+      background: rgba(37, 211, 102, 0.18); color: #25D366;
+      font-size: 0.75rem; font-weight: 700;
+      padding: 0.3rem 0.9rem; border-radius: 999px;
+      margin-bottom: 1rem; border: 1px solid rgba(37, 211, 102, 0.4);
+      letter-spacing: 0.05em; text-transform: uppercase;
     }
-    .popup-box h3 {
-      font-size: 1.4rem;
-      margin-bottom: 0.6rem;
-      line-height: 1.3;
-    }
+    .popup-box h3 { font-size: 1.4rem; margin-bottom: 0.6rem; line-height: 1.3; }
     .popup-box h3 span { color: #25D366; }
-    .popup-box p {
-      font-size: 0.9rem;
-      color: var(--abu-terang);
-      line-height: 1.6;
-      margin-bottom: 1.5rem;
-    }
+    .popup-box p { font-size: 0.9rem; color: var(--abu-terang); line-height: 1.6; margin-bottom: 1.5rem; }
     .popup-btn-join {
-      display: block;
-      width: 100%;
+      display: block; width: 100%;
       background: linear-gradient(90deg, #25D366, #1ebe5b);
-      color: #fff;
-      padding: 0.95rem 1.5rem;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
+      color: #fff; padding: 0.95rem 1.5rem; border-radius: 999px;
+      text-decoration: none; font-weight: 700; font-size: 1rem;
       transition: all 0.2s;
       box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
-      margin-bottom: 0.7rem;
-      border: none;
-      cursor: pointer;
+      margin-bottom: 0.7rem; border: none; cursor: pointer;
     }
-    .popup-btn-join:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 32px rgba(37, 211, 102, 0.55);
-    }
+    .popup-btn-join:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(37, 211, 102, 0.55); }
     .popup-btn-nanti {
-      background: transparent;
-      border: none;
-      color: var(--abu-terang);
-      font-size: 0.85rem;
-      cursor: pointer;
-      padding: 0.4rem;
-      transition: color 0.2s;
-      font-family: inherit;
+      background: transparent; border: none;
+      color: var(--abu-terang); font-size: 0.85rem;
+      cursor: pointer; padding: 0.4rem; transition: color 0.2s; font-family: inherit;
     }
     .popup-btn-nanti:hover { color: var(--teks); }
-    .popup-footnote {
-      font-size: 0.72rem;
-      color: rgba(138, 138, 168, 0.7);
-      margin-top: 0.6rem;
-    }
+    .popup-footnote { font-size: 0.72rem; color: rgba(138, 138, 168, 0.7); margin-top: 0.6rem; }
 
     @media (max-width:600px){ .navbar { justify-content:center; } }
   </style>
@@ -223,16 +162,17 @@
             <li><span>Kategori</span><span id="detail-kategori">-</span></li>
             <li><span>Durasi</span><span id="detail-durasi">-</span></li>
             <li><span>Jumlah foto</span><span id="detail-jumlah">-</span></li>
+            <li id="row-kredit" style="display:none"><span>Kredit</span><span id="detail-kredit">-</span></li>
             <li><span>ID</span><span id="detail-id">-</span></li>
           </ul>
           <div class="btn-group">
             <a href="#" id="btn-pakai" class="btn-utama" target="_blank">🎬 Pakai Template</a>
             <a href="#" id="btn-wa" class="btn-wa">💬 Pesan via WA</a>
           </div>
-          <p style="font-size:.8rem; color:var(--abu-terang); margin-top:1rem; line-height:1.6">
-            <strong>Pakai Template</strong> = buka link template asli (CapCut/Alight).<br>
-            <strong>Pesan via WA</strong> = minta dibikinkan lewat WhatsApp.
+          <p id="info-tipe" style="font-size:.8rem; color:var(--abu-terang); margin-top:1rem; line-height:1.6">
+            <strong>Pakai Template</strong> = buka link template asli (CapCut/Alight).
           </p>
+          <p id="info-extra" style="font-size:.8rem; color:var(--abu-terang); margin-top:.8rem; line-height:1.6; display:none"></p>
         </div>
       </div>
     </section>
@@ -261,18 +201,10 @@
     </div>
   </div>
 
+  <script src="data.js"></script>
   <script>
     const WA_NUMBER = "6288987309829";
-    const DATA_TEMPLATE = [
-      { id:1, judul:"Plecetfik 1:1 || Luo lei", kategori:"1:1", meta:"9 · 0:14", durasi:"0:14", jumlah:9, ikon:"🎬", link:"GANTI_LINK_CAPCUT_1" },
-      { id:2, judul:"JJ 1:1 SOFT SPOKEN", kategori:"JJ", meta:"3 · 0:14", durasi:"0:14", jumlah:3, ikon:"🎬", link:"GANTI_LINK_CAPCUT_2" },
-      { id:3, judul:"1:1 cinta tak lagi disini", kategori:"1:1", meta:"2 project · 0:29", durasi:"0:29", jumlah:2, ikon:"🎬", link:"GANTI_LINK_CAPCUT_3" },
-      { id:4, judul:"Line Without a Hook", kategori:"9:16", meta:"4 · 0:20", durasi:"0:20", jumlah:4, ikon:"🎬", link:"GANTI_LINK_CAPCUT_4" },
-      { id:5, judul:"RfzxKyoken✨1:1", kategori:"Preset", meta:"2 project · 0:28", durasi:"0:28", jumlah:2, ikon:"🎬", link:"GANTI_LINK_CAPCUT_5" },
-      { id:6, judul:"Hi people", kategori:"9:16", meta:"3 · 0:14", durasi:"0:14", jumlah:3, ikon:"🎬", link:"GANTI_LINK_CAPCUT_6" },
-      { id:7, judul:"Malu Malu |: V2", kategori:"JJ", meta:"18 · 0:30", durasi:"0:30", jumlah:18, ikon:"🎬", link:"GANTI_LINK_CAPCUT_7" },
-      { id:8, judul:"9:16 Sunset Vibes", kategori:"9:16", meta:"2 project · 0:29", durasi:"0:29", jumlah:2, ikon:"🎬", link:"GANTI_LINK_CAPCUT_8" }
-    ];
+
     document.addEventListener('DOMContentLoaded', () => {
       const params = new URLSearchParams(window.location.search);
       const id = parseInt(params.get('id'));
@@ -282,48 +214,64 @@
       document.getElementById('detail-preview').textContent = t.ikon;
       document.getElementById('detail-kategori').textContent = t.kategori;
       document.getElementById('detail-durasi').textContent = t.durasi;
-      document.getElementById('detail-jumlah').textContent = t.jumlah + " foto";
+      document.getElementById('detail-jumlah').textContent = t.jumlah ? t.jumlah + " foto" : "-";
       document.getElementById('detail-id').textContent = "#" + t.id;
       document.title = t.judul + " — Rillzy Dex";
 
+      // Kredit
+      const creditRow = document.getElementById('row-kredit');
+      const creditEl = document.getElementById('detail-kredit');
+      if (t.kredit) {
+        creditEl.textContent = t.kredit;
+        creditRow.style.display = 'flex';
+      } else {
+        creditRow.style.display = 'none';
+      }
+
+      // Info tambahan (linktree dll)
+      const infoExtra = document.getElementById('info-extra');
+      if (t.info) {
+        infoExtra.innerHTML = "🔗 " + t.info.replace(/(https?:\/\/[^\s]+)/g,
+          '<a href="$1" target="_blank" rel="noopener" style="color:var(--aksen-terang)">$1</a>');
+        infoExtra.style.display = 'block';
+      } else {
+        infoExtra.style.display = 'none';
+      }
+
+      // Tombol utama
       const btnPakai = document.getElementById('btn-pakai');
-      if (t.link && t.link.startsWith('http')) {
+      const infoTipe = document.getElementById('info-tipe');
+
+      if (t.tipe === 'xml') {
+        const driveId = (t.link.match(/\/d\/([^/]+)/) || [])[1];
+        btnPakai.href = driveId ? `https://drive.google.com/uc?export=download&id=${driveId}` : t.link;
+        btnPakai.textContent = "📥 Download XML";
+        btnPakai.setAttribute('target', '_blank');
+        infoTipe.innerHTML = "<strong>Download XML</strong> = file XML untuk diimport ke Alight Motion / aplikasi editor.";
+      } else if (t.tipe === 'am') {
+        btnPakai.href = t.link;
+        btnPakai.textContent = "📱 Buka di Alight Motion";
+        btnPakai.setAttribute('target', '_blank');
+        infoTipe.innerHTML = "<strong>Buka di Alight Motion</strong> = langsung buka template di aplikasi Alight Motion.";
+      } else if (t.tipe === 'capcut' || (t.link && t.link.startsWith('http'))) {
         btnPakai.href = t.link;
         btnPakai.textContent = "🎬 Pakai Template";
+        btnPakai.setAttribute('target', '_blank');
+        infoTipe.innerHTML = "<strong>Pakai Template</strong> = buka link template asli (CapCut/Alight).";
       } else {
         btnPakai.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("Halo, saya mau link template: " + t.judul);
         btnPakai.textContent = "🔗 Minta Link Template";
+        btnPakai.removeAttribute('target');
+        infoTipe.innerHTML = "<strong>Minta Link</strong> = minta link template lewat WhatsApp.";
       }
 
+      // Tombol WA
       const pesanWA = `Halo Rillzy Dex! Saya mau pesan video.\nTemplate: *${t.judul}* (ID #${t.id})\nSaya kirim fotonya di chat ini ya.`;
       document.getElementById('btn-wa').href =
         "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(pesanWA);
-    });
 
-    // ===== POPUP JOIN CHANNEL =====
-    (function() {
-      const POPUP_KEY = 'rillzy_popup_shown';
-      const overlay = document.getElementById('popup-channel');
-      if (!overlay) return;
-      if (!sessionStorage.getItem(POPUP_KEY)) {
-        setTimeout(() => { overlay.classList.add('tampil'); }, 1500);
-      }
-      function tutupPopup() {
-        overlay.classList.remove('tampil');
-        sessionStorage.setItem(POPUP_KEY, '1');
-      }
-      document.getElementById('popup-close').addEventListener('click', tutupPopup);
-      document.getElementById('popup-nanti').addEventListener('click', tutupPopup);
-      overlay.addEventListener('click', function(e) {
-        if (e.target === overlay) tutupPopup();
-      });
-      document.getElementById('popup-join').addEventListener('click', function() {
-        sessionStorage.setItem(POPUP_KEY, '1');
-      });
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && overlay.classList.contains('tampil')) tutupPopup();
-      });
-    })();
+      initPopupChannel();
+    });
   </script>
 </body>
 </html>
