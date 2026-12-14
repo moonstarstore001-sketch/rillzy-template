@@ -92,6 +92,51 @@ const DATA_TEMPLATE = [
     link:"https://whatsapp.com/channel/0029VbCfCeVLdQeYmq4dHs3i",
     kredit:"@andancoopys!`ft 𝙂𝙂",
     info:"Order AM Premium 20k / 1 tahun: https://wa.me/6282330535446?text=mau+order+am+prem+Dann · Tag @prsttandan kalau repost"
+  },
+  {
+    id:17,
+    judul:"XML Pack — Rifn Stang Genio",
+    kategori:"Preset",
+    meta:"XML · Google Drive",
+    durasi:"-", jumlah:0, ikon:"📦", tipe:"xml",
+    link:"https://drive.google.com/file/d/1_b8K-L2hoiKSX1snSZvbSgZyX9tFNlkD/view?usp=drivesdk",
+    kredit:"@𝘙𝘐𝘍𝘕 𝘚𝘵𝘢𝘯𝘨 𝘎𝘦𝘯𝘪𝘰"
+  },
+  {
+    id:18,
+    judul:"XML Pack — KaiPrst ft VF",
+    kategori:"Preset",
+    meta:"XML · Google Drive",
+    durasi:"-", jumlah:0, ikon:"📦", tipe:"xml",
+    link:"https://drive.google.com/file/d/1kO7KiT7dEE0VSs_2QozxxJQSc9fETGem/view?usp=drivesdk",
+    kredit:"@火 𝙆𝙖𝙞𝙋𝙧𝙨𝙩 ft 𝐕𝐅"
+  },
+  {
+    id:19,
+    judul:"Template Alight Motion — KaiPrst ft VF (5MB)",
+    kategori:"Alight",
+    meta:"AM · 5MB",
+    durasi:"-", jumlah:0, ikon:"📱", tipe:"am",
+    link:"https://alightcreative.com/am/share/u/SC7RwSeTYCSYaGlSPb1JQJLyjpl1/p/5E2voul9zO-d04dcb3054bf691d",
+    kredit:"@火 𝙆𝙖𝙞𝙋𝙧𝙨𝙩 ft 𝐕𝐅"
+  },
+  {
+    id:20,
+    judul:"Template Alight Motion — Seann (5MB)",
+    kategori:"Alight",
+    meta:"AM · 5MB",
+    durasi:"-", jumlah:0, ikon:"📱", tipe:"am",
+    link:"https://alightcreative.com/am/share/u/NEMrgg9RuLZxl3rmxn5GTNYSvTh2/p/RJVllG2hE6-d893f486d3693cdc",
+    kredit:"@Seanncoopys!`ft 𝙂𝙂"
+  },
+  {
+    id:21,
+    judul:"XML Pack — Seann (Bagian 10)",
+    kategori:"Preset",
+    meta:"XML · Saluran WA",
+    durasi:"-", jumlah:0, ikon:"📦", tipe:"channel",
+    link:"https://whatsapp.com/channel/0029VbDrr69DJ6GzsPCrAL3V",
+    kredit:"@Seanncoopys!`ft 𝙂𝙂"
   }
 ];
 
