@@ -3,7 +3,7 @@
 // Tambah template baru cukup edit file ini saja.
 // Field:
 //   id, judul, kategori, meta, durasi, jumlah, ikon,
-//   tipe: "capcut" | "am" | "xml" | "none"
+//   tipe: "capcut" | "am" | "xml" | "channel" | "none"
 //   link, kredit (opsional), info (opsional)
 // ==========================================================
 
@@ -72,6 +72,26 @@ const DATA_TEMPLATE = [
     link:"https://alightcreative.com/am/share/u/ZUfkXuEKijaaJDf36Gl6MjoTFd32/p/8xCQjIggys-323006d231269bbd",
     kredit:"@IKY || 𝐏𝐑𝐄𝐒𝐄𝐓",
     info:"Paket lengkap (AM + CC Prem + jasa edit) di: https://linktr.ee/ikky_peset"
+  },
+  {
+    id:15,
+    judul:"Template Alight Motion — Dann (163)",
+    kategori:"Alight",
+    meta:"AM · 5MB",
+    durasi:"-", jumlah:0, ikon:"📱", tipe:"am",
+    link:"https://alightcreative.com/am/share/u/TlCE5Sy5HdQ7SYFPnZhWvFMawbm1/p/6LsNWEa72c-567196e27ed9ca4a",
+    kredit:"@andancoopys!`ft 𝙂𝙂",
+    info:"Order AM Premium 20k / 1 tahun: https://wa.me/6282330535446?text=mau+order+am+prem+Dann"
+  },
+  {
+    id:16,
+    judul:"XML Pack — Dann (163)",
+    kategori:"Preset",
+    meta:"XML · Saluran WA",
+    durasi:"-", jumlah:0, ikon:"📦", tipe:"channel",
+    link:"https://whatsapp.com/channel/0029VbCfCeVLdQeYmq4dHs3i",
+    kredit:"@andancoopys!`ft 𝙂𝙂",
+    info:"Order AM Premium 20k / 1 tahun: https://wa.me/6282330535446?text=mau+order+am+prem+Dann · Tag @prsttandan kalau repost"
   }
 ];
 

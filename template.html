@@ -228,7 +228,7 @@
         creditRow.style.display = 'none';
       }
 
-      // Info tambahan (linktree dll)
+      // Info tambahan (linktree / order dll)
       const infoExtra = document.getElementById('info-extra');
       if (t.info) {
         infoExtra.innerHTML = "🔗 " + t.info.replace(/(https?:\/\/[^\s]+)/g,
@@ -238,7 +238,7 @@
         infoExtra.style.display = 'none';
       }
 
-      // Tombol utama
+      // Tombol utama sesuai tipe
       const btnPakai = document.getElementById('btn-pakai');
       const infoTipe = document.getElementById('info-tipe');
 
@@ -248,6 +248,11 @@
         btnPakai.textContent = "📥 Download XML";
         btnPakai.setAttribute('target', '_blank');
         infoTipe.innerHTML = "<strong>Download XML</strong> = file XML untuk diimport ke Alight Motion / aplikasi editor.";
+      } else if (t.tipe === 'channel') {
+        btnPakai.href = t.link;
+        btnPakai.textContent = "📢 Buka Saluran XML";
+        btnPakai.setAttribute('target', '_blank');
+        infoTipe.innerHTML = "<strong>Buka Saluran</strong> = link XML dibagikan lewat saluran WhatsApp.";
       } else if (t.tipe === 'am') {
         btnPakai.href = t.link;
         btnPakai.textContent = "📱 Buka di Alight Motion";
